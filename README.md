@@ -9,21 +9,6 @@
 </p>
 
 <p align="center">
-  <a href="https://go.nli.one/billing">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kdeldycke/awesome-billing/main/assets/whop-logo-dark-background.svg">
-      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kdeldycke/awesome-billing/main/assets/whop-logo-light-background.svg">
-      <img width="300" src="https://raw.githubusercontent.com/kdeldycke/awesome-billing/main/assets/whop-logo-light-background.svg" alt="Whop">
-    </picture>
-    <br/>
-    <strong>Sponsored by Whop:</strong> if you use awesome-billing to design pricing, invoicing and subscription flows, Whop is a way to accept payments, manage subscriptions and sell your software, services or digital products worldwide, at competitive fees.
-  </a>
-  <br/>
-  <sup><i>(Partner link: your partner earns a commission from Whop, at no extra cost to you. As a bonus, you get their exclusive resources by private message after signing up, plus reduced fees within 24 to 48 hours.)</i></sup>
-  <br/><br/>
-</p>
-
-<p align="center">
   <a href="https://github.com/sponsors/kdeldycke">
     <strong>Your brand → here 🚀</strong>
     <br/>
@@ -40,7 +25,7 @@
 
 Any company needs at one point to get money from customers. That's when things gets messy for us developers, as we try to reconcile the complexity of the business with our software stack.
 
-This [![Awesome](https://awesome.re/badge-flat.svg)](https://github.com/sindresorhus/awesome) ⭐ 546,164 | 🐛 102 | 📅 2026-09-02 list helps software engineers **bootstrap billing & payments systems, and make sense of invoicing, pricing, accounting, marketplace, fraud and business intelligence**.
+This [![Awesome](https://awesome.re/badge-flat.svg)](https://github.com/sindresorhus/awesome) ⭐ 562,448 | 🐛 101 | 📅 2026-09-02 list helps software engineers **bootstrap billing & payments systems, and make sense of invoicing, pricing, accounting, marketplace, fraud and business intelligence**.
 
 ## Contents
 
@@ -106,7 +91,7 @@ In a Stanford class providing an [overview of cloud computing](https://web.stanf
 
 <!--lint disable double-link-->
 
-Billing is one of the transversal pillar of the ecosystem, where customers, products and business meets. The [other pillar being Identity and Access Management (IAM) 👤](https://github.com/kdeldycke/awesome-iam/) ⭐ 2,333 | 🐛 2 | 📅 2026-11-30.
+Billing is one of the transversal pillar of the ecosystem, where customers, products and business meets. The [other pillar being Identity and Access Management (IAM) 👤](https://github.com/kdeldycke/awesome-iam/) ⭐ 2,346 | 🐛 2 | 📅 2026-12-30.
 
 <!--lint enable double-link-->
 
@@ -116,7 +101,7 @@ This highlight the strategic importance of the domain, not only for cloud provid
 
 * [Billing systems are a nightmare for engineers](https://news.ycombinator.com/item?id=31424450) - There is a shadow army of billing software engineers behind the biggest companies of the world. Here they share their nightmare stories.
 
-* [Open guide to AWS](https://github.com/open-guides/og-aws#billing-and-cost-management) ⭐ 36,458 | 🐛 178 | 🌐 Shell | 📅 2024-08-16 - Links to the *Billing and Cost Management* section which details the broad characteristics of billing for a cloud provider.
+* [Open guide to AWS](https://github.com/open-guides/og-aws#billing-and-cost-management) ⭐ 36,446 | 🐛 179 | 🌐 Shell | 📅 2024-08-16 - Links to the *Billing and Cost Management* section which details the broad characteristics of billing for a cloud provider.
 
 * [Billed for ¥21,120, invoiced at ¥2,112,000 and paid ¥2,112,000](https://xunroll.com/thread/1668082843728367616) - Get rid of integers and floats for monetary values. Use decimals. Or fallback to strings and [parse them, don't validate](https://lexi-lambda.github.io/blog/2019/11/05/parse-don-t-validate/). Or face the risks of anomalous x100 charges, like [Google with its coupons](https://web.archive.org/web/20250326135824/http://rachelbythebay.com/w/2022/12/02/25k/).
 
@@ -142,9 +127,9 @@ From monthly subscription to commodity-like on-the-go consumption, there's plent
 
 The dynamic scheme for elastic resources.
 
-* [Lago](https://github.com/getlago/lago) ⭐ 10,951 | 🐛 18 | 🌐 Go | 📅 2026-12-01 - 💸 Open-source metering & usage-based billing in Ruby. Lago SAS sells a hosted Cloud and Premium add-ons on top of the AGPL core.
+* [Lago](https://github.com/getlago/lago) ⭐ 11,048 | 🐛 35 | 🌐 Go | 📅 2026-12-31 - 💸 Open-source metering & usage-based billing in Ruby. Lago SAS sells a hosted Cloud and Premium add-ons on top of the AGPL core.
 
-* [CGRateS](https://github.com/cgrates/cgrates) ⭐ 532 | 🐛 60 | 🌐 Go | 📅 2026-12-01 - 🆓 An open-source, fast (50k+ CPS) and scalable (load-balancer + replication included) real-time billing for ISPs and Telecom Operators, written in Go. Vendor-neutral, support-only commercial model.
+* [CGRateS](https://github.com/cgrates/cgrates) ⭐ 535 | 🐛 68 | 🌐 Go | 📅 2026-12-31 - 🆓 An open-source, fast (50k+ CPS) and scalable (load-balancer + replication included) real-time billing for ISPs and Telecom Operators, written in Go. Vendor-neutral, support-only commercial model.
 
 * [Why I Love Usage-Based Pricing](https://www.rdegges.com/2020/the-only-type-of-api-services-ill-use/) - “The most important reason I like this pricing model is that it heavily incentivizes both the customer and the service provider to act in everyone's best interest.” Also details issues with other pricing models.
 
@@ -176,7 +161,7 @@ The dynamic scheme for elastic resources.
 
 Highly popular for SaaS businesses, subscription plans are easy to comprehend.
 
-* [Lotus](https://github.com/uselotus/lotus) ⭐ 1,843 | 🐛 34 | 🌐 Python | 📅 2026-11-30 - 🆓 Open-source project to manage pricing & packaging infrastructure. Lotus Inc. only sells managed hosting on top of the MIT core.
+* [Lotus](https://github.com/uselotus/lotus) ⭐ 1,848 | 🐛 34 | 🌐 Python | 📅 2026-12-18 - 🆓 Open-source project to manage pricing & packaging infrastructure. Lotus Inc. only sells managed hosting on top of the MIT core.
 
 * [`f-license`](https://github.com/furkansenharputlu/f-license) ⭐ 825 | 🐛 11 | 🌐 Go | 📅 2024-02-29 - 🆓 Open-source license key generation and verification tool in Go. Solo-maintainer project, no commercial offering.
 
@@ -224,7 +209,7 @@ Survey methods and price discovery techniques to find the right price point.
 
 The central repository of all available services, products, variants, options and pricing available to the customer to purchase. Catalogs for cloud services are most of the time tailor-made, but there is some classic PDM solutions ([Product Data Management](https://en.wikipedia.org/wiki/Product_information_management), a.k.a. PIM for Product Information Management) out there that might fit the bill.
 
-* [Pimcore](https://github.com/pimcore/pimcore) ⭐ 3,893 | 🐛 135 | 🌐 PHP | 📅 2026-12-02 - 💸 An open-source UI and database to manage product metadata, written in PHP Symfony. Pimcore GmbH sells Enterprise Subscription, PaaS, and proprietary modules on top of the GPL/POCL core.
+* [Pimcore](https://github.com/pimcore/pimcore) ⭐ 3,907 | 🐛 157 | 🌐 PHP | 📅 2027-01-01 - 💸 An open-source UI and database to manage product metadata, written in PHP Symfony. Pimcore GmbH sells Enterprise Subscription, PaaS, and proprietary modules on top of the GPL/POCL core.
 
 * [GCP Product Catalog](https://cloud.google.com/blog/products/gcp/introducing-cloud-billing-catalog-api-gcp-pricing-in-real-time) - All GCP SKUs available as an API.
 
@@ -232,7 +217,7 @@ The central repository of all available services, products, variants, options an
 
 Simulate a virtual invoice depending on the resource you plan to use.
 
-* [Infracost](https://github.com/infracost/infracost) ⭐ 12,633 | 🐛 3 | 🌐 Go | 📅 2026-12-01 - 💸 Cloud cost estimates from Terraform code, surfaced as a breakdown in the terminal or as a diff in pull requests before resources are provisioned. Infracost Inc. sells a hosted dashboard (Infracost Cloud) on top of the Apache-2.0 CLI.
+* [Infracost](https://github.com/infracost/infracost) ⭐ 12,666 | 🐛 2 | 🌐 Go | 📅 2026-12-31 - 💸 Cloud cost estimates from Terraform code, surfaced as a breakdown in the terminal or as a diff in pull requests before resources are provisioned. Infracost Inc. sells a hosted dashboard (Infracost Cloud) on top of the Apache-2.0 CLI.
 
 * [Cloudorado](https://web.archive.org/web/20250917102424/https://www.cloudorado.com/) - 💸 A comparison matrix which use ECU (Amazon's vCPU) as a CPU power measure unit. Operated by Cloudorado as a commercial cloud-comparison product.
 
@@ -242,11 +227,11 @@ Simulate a virtual invoice depending on the resource you plan to use.
 
 Help your customers predict their upcoming and future consumption based on their past usage.
 
-* [`sktime`](https://github.com/alan-turing-institute/sktime) ⭐ 10,110 | 🐛 2,941 | 🌐 Python | 📅 2026-12-02 - 🆓 Python library for time-series machine learning, governed by the Alan Turing Institute. See the [forecasting tutorial](https://github.com/alan-turing-institute/sktime/blob/master/examples/01_forecasting.ipynb) ⭐ 10,110 | 🐛 2,941 | 🌐 Python | 📅 2026-12-02 and the [differences between sktime and the Prophet project](https://news.ycombinator.com/item?id=24543861).
+* [`sktime`](https://github.com/alan-turing-institute/sktime) ⭐ 10,182 | 🐛 3,490 | 🌐 Python | 📅 2026-12-31 - 🆓 Python library for time-series machine learning, governed by the Alan Turing Institute. See the [forecasting tutorial](https://github.com/alan-turing-institute/sktime/blob/master/examples/01_forecasting.ipynb) ⭐ 10,182 | 🐛 3,490 | 🌐 Python | 📅 2026-12-31 and the [differences between sktime and the Prophet project](https://news.ycombinator.com/item?id=24543861).
 
-* [Darts](https://github.com/unit8co/darts) ⭐ 9,605 | 🐛 235 | 🌐 Python | 📅 2026-11-24 - 🆓 Python library for user-friendly forecasting and anomaly detection on time series, stewarded by Unit8 SA which only sells consulting around it (no paid library tier). Wraps a huge number of models, including [Prophet](https://facebook.github.io/prophet/). Great for experiments, but bear in mind that all the [models in Darts expects](https://news.ycombinator.com/item?id=37665435) that your data comes at a very regular interval, and make a lot of assumptions about their shape.
+* [Darts](https://github.com/unit8co/darts) ⭐ 9,645 | 🐛 263 | 🌐 Python | 📅 2026-12-30 - 🆓 Python library for user-friendly forecasting and anomaly detection on time series, stewarded by Unit8 SA which only sells consulting around it (no paid library tier). Wraps a huge number of models, including [Prophet](https://facebook.github.io/prophet/). Great for experiments, but bear in mind that all the [models in Darts expects](https://news.ycombinator.com/item?id=37665435) that your data comes at a very regular interval, and make a lot of assumptions about their shape.
 
-* [Komiser](https://github.com/mlabouardy/komiser) ⭐ 4,152 | 🐛 271 | 🌐 Go | 📅 2026-09-10 - 💸 Open-source tool to stay under budget by uncovering hidden costs, monitoring increases in spend, and making impactful changes based on custom recommendations. Tailwarden sells a hosted SaaS on top.
+* [Komiser](https://github.com/mlabouardy/komiser) ⭐ 4,151 | 🐛 271 | 🌐 Go | 📅 2026-09-10 - 💸 Open-source tool to stay under budget by uncovering hidden costs, monitoring increases in spend, and making impactful changes based on custom recommendations. Tailwarden sells a hosted SaaS on top.
 
 * [Forecasting: Principles and Practice](https://otexts.com/fpp2/) - “Comprehensive introduction to forecasting methods and to present enough information about each method for readers to be able to use them sensibly.”
 
@@ -262,7 +247,7 @@ Help your customers predict their upcoming and future consumption based on their
 
 A marketplace connect supply with demand that lead to a financial transaction. If there is no payment involved, then it is an aggregator, or a hub. Not a marketplace.
 
-* [Papers we love: Auctions and Bidding](https://github.com/papers-we-love/papers-we-love/tree/master/economics#auctions-and-bidding) ⭐ 112,040 | 🐛 4 | 🌐 Shell | 📅 2026-10-28 - A collection of papers on bidding and auctions.
+* [Papers we love: Auctions and Bidding](https://github.com/papers-we-love/papers-we-love/tree/master/economics#auctions-and-bidding) ⭐ 112,941 | 🐛 1 | 🌐 Python | 📅 2027-01-01 - A collection of papers on bidding and auctions.
 
 * [Customized Regression Model for Airbnb Dynamic Pricing](https://www.kdd.org/kdd2018/accepted-papers/view/customized-regression-model-for-airbnb-dynamic-pricing) - This paper describes the pricing strategy model deployed at Airbnb.
 
@@ -336,11 +321,11 @@ Everything you need to know about the daily practice of keeping your accounting 
 
 * [Frappe Books](https://github.com/frappe/books) ⚠️ Archived - 🆓 Free desktop book-keeping software for small-businesses and freelancers, with no paid edition.
 
-* [Formance Ledger](https://github.com/formancehq/ledger) ⭐ 1,497 | 🐛 85 | 🌐 Go | 📅 2026-12-02 - 💸 MIT-licensed programmable double-entry ledger with the Numscript DSL, multi-currency, REST API, and Docker deployment usable standalone. Formance sells Enterprise add-ons (Wallets, Flows, Reconciliation, pre-built connectors, SSO, RBAC, audit logs) on top, but the core ledger is fully functional in OSS.
+* [Formance Ledger](https://github.com/formancehq/ledger) ⭐ 1,539 | 🐛 64 | 🌐 Go | 📅 2027-01-01 - 💸 MIT-licensed programmable double-entry ledger with the Numscript DSL, multi-currency, REST API, and Docker deployment usable standalone. Formance sells Enterprise add-ons (Wallets, Flows, Reconciliation, pre-built connectors, SSO, RBAC, audit logs) on top, but the core ledger is fully functional in OSS.
 
-* [Blnk](https://github.com/blnkfinance/blnk) ⭐ 612 | 🐛 15 | 🌐 Go | 📅 2026-11-30 - 💸 Apache-2.0 double-entry ledger exposed as a REST API, with Go, TypeScript, Python and Java SDKs. Inflight transactions hold a pending leg until it is committed or voided, and the reconciliation engine matches external statements against custom rules. Blnk Finance sells a managed cloud adding back-office reports, audit logs and team permissions on top, but the core ledger, reconciliation and identity features are fully functional in OSS.
+* [Blnk](https://github.com/blnkfinance/blnk) ⭐ 647 | 🐛 7 | 🌐 Go | 📅 2026-12-31 - 💸 Apache-2.0 double-entry ledger exposed as a REST API, with Go, TypeScript, Python and Java SDKs. Inflight transactions hold a pending leg until it is committed or voided, and the reconciliation engine matches external statements against custom rules. Blnk Finance sells a managed cloud adding back-office reports, audit logs and team permissions on top, but the core ledger, reconciliation and identity features are fully functional in OSS.
 
-* [Luca](https://github.com/brandon-rhodes/luca) ⭐ 73 | 🐛 1 | 🌐 Python | 📅 2026-03-03 - 🆓 YAML accounting and JSON tax forms, solo-maintained.
+* [Luca](https://github.com/brandon-rhodes/luca) ⭐ 73 | 🐛 1 | 🌐 Python | 📅 2026-12-30 - 🆓 YAML accounting and JSON tax forms, solo-maintained.
 
 * [So, you want to learn Bookkeeping!](https://www.dwmbeancounter.com/BCTutorials/BCIntro/index.html) - Focus on the daily operations of recording and maintaining the transactions of a business.
 
@@ -356,11 +341,11 @@ Everything you need to know about the daily practice of keeping your accounting 
 
 Now that you're somewhat familiar with the concepts and practice of accounting, here are some resources to help you implement that knowledge into software systems.
 
-* [TigerBeetle](https://github.com/tigerbeetle/tigerbeetle) ⭐ 17,551 | 🐛 112 | 🌐 Zig | 📅 2026-12-01 - 🆓 A distributed financial accounting database to ensure that the money either moves, or doesn't move, that it doesn't get lost somewhere in between. All features are in the Apache-2.0 OSS repo; TigerBeetle Inc. sells managed hosting and support, not gated features. It has been [tested on Jepsen](https://jepsen.io/analyses/tigerbeetle-0.16.11), which tested its strong serializability.
+* [TigerBeetle](https://github.com/tigerbeetle/tigerbeetle) ⭐ 17,699 | 🐛 105 | 🌐 Zig | 📅 2026-12-21 - 🆓 A distributed financial accounting database to ensure that the money either moves, or doesn't move, that it doesn't get lost somewhere in between. All features are in the Apache-2.0 OSS repo; TigerBeetle Inc. sells managed hosting and support, not gated features. It has been [tested on Jepsen](https://jepsen.io/analyses/tigerbeetle-0.16.11), which tested its strong serializability.
 
-* [Django Hordak](https://github.com/adamcharnock/django-hordak) ⭐ 273 | 🐛 8 | 🌐 Python | 📅 2026-04-02 - 🆓 Core functionality of a double entry accounting system for Django, single-maintainer MIT library.
+* [Django Hordak](https://github.com/adamcharnock/django-hordak) ⭐ 274 | 🐛 10 | 🌐 Python | 📅 2026-04-02 - 🆓 Core functionality of a double entry accounting system for Django, single-maintainer MIT library.
 
-* [Managed accounts for Django](https://github.com/django-oscar/django-oscar-accounts) ⭐ 211 | 🐛 18 | 🌐 Python | 📅 2024-04-23 - 🆓 A 'managed account' is an allocation of money that can be debited and credited. Community-maintained django-oscar extension.
+* [Managed accounts for Django](https://github.com/django-oscar/django-oscar-accounts) ⭐ 212 | 🐛 18 | 🌐 Python | 📅 2024-04-23 - 🆓 A 'managed account' is an allocation of money that can be debited and credited. Community-maintained django-oscar extension.
 
 * [Moonpig: a billing system that doesn't suck](https://blog.plover.com/prog/Moonpig.html) - Design decisions behind a billing and accounting system. Key takeaway: some companies still pays by checks; do not use floats; complex customer workflows; date and time issues; mutable data.
 
@@ -470,27 +455,27 @@ Once issued, an invoice must be immutable.
 
 ### Generators
 
-* [InvoicePlane](https://github.com/InvoicePlane/InvoicePlane) ⭐ 3,294 | 🐛 112 | 🌐 PHP | 📅 2026-12-01 - 🆓 A self-hosted open-source application for managing your invoices, clients and payments. Community project, no paid edition.
+* [InvoicePlane](https://github.com/InvoicePlane/InvoicePlane) ⭐ 3,345 | 🐛 144 | 🌐 PHP | 📅 2026-12-27 - 🆓 A self-hosted open-source application for managing your invoices, clients and payments. Community project, no paid edition.
 
-* [Invoice Builder](https://github.com/piratuks/invoice-builder) ⭐ 1,681 | 🐛 15 | 🌐 TypeScript | 📅 2026-12-01 - 🆓 Offline-first desktop app to create, manage and export invoices and quotes to PDF, with all data kept in a local database you own.
+* [Invoice Builder](https://github.com/piratuks/invoice-builder) ⭐ 1,768 | 🐛 17 | 🌐 TypeScript | 📅 2027-01-01 - 🆓 Offline-first desktop app to create, manage and export invoices and quotes to PDF, with all data kept in a local database you own.
 
 * [Ruby Invoicing Framework](https://github.com/code-mancers/invoicing) ⭐ 266 | 🐛 17 | 🌐 Ruby | 📅 2023-08-29 - 🆓 For generating and displaying invoices (ideal for commercial Rails apps). It allows for flexible business logic; provides tools for tax handling, commission calculation etc.
 
-* [InvoiceGenerator](https://github.com/by-cx/InvoiceGenerator) ⭐ 184 | 🐛 9 | 🌐 Python | 📅 2026-08-12 - 🆓 Python library to generate simple invoices.
+* [InvoiceGenerator](https://github.com/by-cx/InvoiceGenerator) ⭐ 185 | 🐛 9 | 🌐 Python | 📅 2026-08-12 - 🆓 Python library to generate simple invoices.
 
-* [klirr](https://github.com/sajjon/klirr) ⭐ 146 | 🐛 0 | 🌐 Rust | 📅 2026-06-01 - 🆓 Zero-maintenance FOSS CLI tool for generating beautiful invoices for services and expenses.
+* [klirr](https://github.com/sajjon/klirr) ⭐ 148 | 🐛 0 | 🌐 Rust | 📅 2026-06-01 - 🆓 Zero-maintenance FOSS CLI tool for generating beautiful invoices for services and expenses.
 
 * [microinvoice](https://github.com/baptistejamin/node-microinvoice) ⭐ 145 | 🐛 2 | 🌐 TypeScript | 📅 2026-11-20 - 🆓 Fast Node.js library to generate PDF invoices with PDFKit, no headless browser required.
 
 ### Extractors
 
-* [InvoiceNet](https://github.com/naiveHobo/InvoiceNet) ⭐ 2,699 | 🐛 72 | 🌐 Python | 📅 2024-05-03 - 🆓 Deep neural network to extract intelligent information from invoice documents.
+* [InvoiceNet](https://github.com/naiveHobo/InvoiceNet) ⭐ 2,695 | 🐛 72 | 🌐 Python | 📅 2024-05-03 - 🆓 Deep neural network to extract intelligent information from invoice documents.
 
 ### Electronic invoices
 
-* [GOBL](https://github.com/invopop/gobl) ⭐ 323 | 🐛 52 | 🌐 Go | 📅 2026-12-02 - 💸 JSON Schema, Open Source Go library, global tax database, with conversion tools, all in one. Invopop sells a managed e-invoicing SaaS implementation on top of the open spec.
+* [GOBL](https://github.com/invopop/gobl) ⭐ 327 | 🐛 68 | 🌐 Go | 📅 2027-01-01 - 💸 JSON Schema, Open Source Go library, global tax database, with conversion tools, all in one. Invopop sells a managed e-invoicing SaaS implementation on top of the open spec.
 
-* [Factur-X](https://github.com/akretion/factur-x) ⭐ 317 | 🐛 18 | 🌐 XSLT | 📅 2026-11-19 - 🆓 Python library to support the e-invoicing standard for France and Germany.
+* [Factur-X](https://github.com/akretion/factur-x) ⭐ 319 | 🐛 28 | 🌐 XSLT | 📅 2026-12-28 - 🆓 Python library to support the e-invoicing standard for France and Germany.
 
 * [Invoice Security Vulnerabilities](https://invoice.secvuln.info) - European Union introduced a "standard" in XML format, which comes with a set of security vulnerabilities.
 
@@ -500,13 +485,11 @@ Once issued, an invoice must be immutable.
 
 ## Payments
 
-* [Hyperswitch](https://github.com/juspay/hyperswitch) ⭐ 45,959 | 🐛 2,382 | 🌐 Rust | 📅 2026-12-02 - 💸 Open-source backend for payment processing. Juspay sells Hyperswitch Cloud and a self-host Enterprise edition; the OSS is functionally complete with 90+ connectors, vault, routing, 3DS, and fraud orchestration.
+* [Hyperswitch](https://github.com/juspay/hyperswitch) ⭐ 47,499 | 🐛 2,522 | 🌐 Rust | 📅 2027-01-01 - 💸 Open-source backend for payment processing. Juspay sells Hyperswitch Cloud and a self-host Enterprise edition; the OSS is functionally complete with 90+ connectors, vault, routing, 3DS, and fraud orchestration.
 
-* [Polar](https://github.com/polarsource/polar) ⭐ 10,529 | 🐛 138 | 🌐 Python | 📅 2026-12-02 - 💸 Open-source monetization platform to sell SaaS and digital products. Polar Software Inc. runs the hosted polar.sh service as the merchant of record, handling billing, sales tax and VAT remittance for a cut of each transaction; the self-hostable OSS ships the full stack (checkout, subscriptions, usage metering, license keys) on top of your own Stripe account.
+* [Polar](https://github.com/polarsource/polar) ⭐ 10,598 | 🐛 193 | 🌐 Python | 📅 2027-01-01 - 💸 Open-source monetization platform to sell SaaS and digital products. Polar Software Inc. runs the hosted polar.sh service as the merchant of record, handling billing, sales tax and VAT remittance for a cut of each transaction; the self-hostable OSS ships the full stack (checkout, subscriptions, usage metering, license keys) on top of your own Stripe account.
 
-* [moov](https://github.com/moov-io) - 🆓 Suite of Apache-2.0 libraries for financial technology, including [`moov-io/ach`](https://github.com/moov-io/ach) ⭐ 574 | 🐛 13 | 🌐 Go | 📅 2026-12-01, [`iso8583`](https://github.com/moov-io/iso8583) ⭐ 541 | 🐛 26 | 🌐 Go | 📅 2026-12-01, and [`watchman`](https://github.com/moov-io/watchman) ⭐ 527 | 🐛 1 | 🌐 Go | 📅 2026-12-02. No paid product on top.
-
-* [Whop](https://go.nli.one/billing) - Platform to accept payments, manage subscriptions and sell software, services or digital products worldwide, at competitive fees. Partner link: the sponsor of this list earns a commission from Whop, at no extra cost to you.
+* [moov](https://github.com/moov-io) - 🆓 Suite of Apache-2.0 libraries for financial technology, including [`moov-io/ach`](https://github.com/moov-io/ach) ⭐ 578 | 🐛 14 | 🌐 Go | 📅 2027-01-01, [`iso8583`](https://github.com/moov-io/iso8583) ⭐ 546 | 🐛 39 | 🌐 Go | 📅 2027-01-01, and [`watchman`](https://github.com/moov-io/watchman) ⭐ 541 | 🐛 12 | 🌐 Go | 📅 2027-01-01. No paid product on top.
 
 * [The Best Payment Gateway for Startups](https://web.archive.org/web/20230204235716/http://aynuriev.com/best-payment-gateway-startups/) - A benchmark of top payment providers, their pricing and models.
 
@@ -550,7 +533,7 @@ The most popular payment device.
 
 The old-fashioned way of payment: by the way of banks.
 
-* [Swift Codes Repository](https://github.com/PeterNotenboom/SwiftCodes) ⭐ 201 | 🐛 4 | 📅 2019-08-09 - 🆓 Static JSON dataset of SWIFT/BIC codes for banks worldwide, scraped from the site above. Last refreshed in 2019 but still the largest free reference; SWIFT codes change slowly so the data remains broadly usable.
+* [Swift Codes Repository](https://github.com/PeterNotenboom/SwiftCodes) ⭐ 200 | 🐛 4 | 📅 2019-08-09 - 🆓 Static JSON dataset of SWIFT/BIC codes for banks worldwide, scraped from the site above. Last refreshed in 2019 but still the largest free reference; SWIFT codes change slowly so the data remains broadly usable.
 
 * [A (shallow) dive into the American banking system](https://blog.yossarian.net/2019/12/25/A-shallow-dive-into-the-American-banking-system) - Collection of miscellaneous notes primarily focused on the common cases of routable accounts, i.e. checking and savings.
 
@@ -584,11 +567,11 @@ There's monetary incentives to exploit your business. Be prepared to fight horde
 
 <!--lint disable double-link-->
 
-* [Awesome List of IAM: Fraud links](https://github.com/kdeldycke/awesome-iam#fraud) ⭐ 2,333 | 🐛 2 | 📅 2026-11-30 - Section dedicated to fraud management related to user accounts, from our sister repository.
+* [Awesome List of IAM: Fraud links](https://github.com/kdeldycke/awesome-iam#fraud) ⭐ 2,346 | 🐛 2 | 📅 2026-12-30 - Section dedicated to fraud management related to user accounts, from our sister repository.
 
 <!--lint enable double-link-->
 
-* [Awesome Fraud Detection Research Papers](https://github.com/benedekrozemberczki/awesome-fraud-detection-papers) ⭐ 1,846 | 🐛 3 | 🌐 Python | 📅 2026-01-05 - Papers sourced from several conferences on all sort of fraud: credit card, payment transactions, loans, customs inspections, money laundering networks, and more.
+* [Awesome Fraud Detection Research Papers](https://github.com/benedekrozemberczki/awesome-fraud-detection-papers) ⭐ 1,852 | 🐛 4 | 🌐 Python | 📅 2026-01-05 - Papers sourced from several conferences on all sort of fraud: credit card, payment transactions, loans, customs inspections, money laundering networks, and more.
 
 * [Mojaloop Fraud Risk Management](https://github.com/mojaloop/fraud_risk_management/tree/master/typology-214/src/rules) ⚠️ Archived - 🆓 Concrete AML rule implementations from the Mojaloop Foundation: transaction mirroring (90-100% amount-match window), multi-tier payee-graph traversal for layering detection, account-dormancy reactivation, large-transaction-payer, new-payee-transfer. Repo is archived but the rules are static reference material rarely seen elsewhere in OSS.
 
@@ -620,7 +603,7 @@ The majority of fraud is exploiting the most common popular payment device: cred
 
 Synthetic score based on a collection of signals are often the best proxy of user's trustworthiness. Customer support most of the time rely on them to take action when these actions are not triggered automatically.
 
-* [Awesome Credit Modeling](https://github.com/mourarthur/awesome-credit-modeling#readme) ⭐ 180 | 🐛 0 | 📅 2024-02-01 - How to use statistical methods to classify applicants into categories to reduce risks. Lots of inspiration and research papers there to improve general scoring.
+* [Awesome Credit Modeling](https://github.com/mourarthur/awesome-credit-modeling#readme) ⭐ 182 | 🐛 0 | 📅 2024-02-01 - How to use statistical methods to classify applicants into categories to reduce risks. Lots of inspiration and research papers there to improve general scoring.
 
 * [GCP improved account management policies to better support customers](https://cloudplatform.googleblog.com/2018/07/improving-our-account-management-policies-to-better-support-customers.html) - Or why relying too much on fraud automation might lead to disgruntled users.
 
@@ -700,7 +683,7 @@ How much value do you produce per customer? The Customer Lifetime Value (CLV, or
 
 <!--lint ignore balanced-punctuation-->
 
-* [PyMC-Marketing](https://github.com/pymc-labs/pymc-marketing) ⭐ 1,317 | 🐛 522 | 🌐 Python | 📅 2026-12-02 - 🆓 A full-featured Python package to analyze your users based on their "alive" and "dead" states. Apache-2.0 library stewarded by PyMC Labs, which only sells consulting services around it (no paid library tier).
+* [PyMC-Marketing](https://github.com/pymc-labs/pymc-marketing) ⭐ 1,366 | 🐛 538 | 🌐 Python | 📅 2027-01-01 - 🆓 A full-featured Python package to analyze your users based on their "alive" and "dead" states. Apache-2.0 library stewarded by PyMC Labs, which only sells consulting services around it (no paid library tier).
 
 * [Churn Prediction](https://towardsdatascience.com/customer-churn-prediction-with-text-and-interpretability-bd3d57af34b1/) - “How to use Python in a simplistic way to fuel your company's growth by applying the predictive approach to all your actions.” Relies on XGBoost binary classification.
 
@@ -726,11 +709,11 @@ To industrialize data production and consumption, your need data engineers to cl
 
 Software to build visualizations, dashboards, SQL queries and drill down into data.
 
-* [Apache Superset](https://github.com/apache/superset) ⭐ 75,772 | 🐛 676 | 🌐 Python | 📅 2026-12-02 - 🆓 Enterprise-ready business intelligence web application, governed by the Apache Software Foundation.
+* [Apache Superset](https://github.com/apache/superset) ⭐ 76,161 | 🐛 445 | 🌐 Python | 📅 2027-01-01 - 🆓 Enterprise-ready business intelligence web application, governed by the Apache Software Foundation.
 
-* [`redash`](https://github.com/getredash/redash) ⭐ 28,919 | 🐛 787 | 🌐 TypeScript | 📅 2026-12-01 - 🆓 Connect and query your data sources, build dashboards to visualize data and share them with your company. Owned by Databricks but the hosted SaaS shut down in 2021, so the project is now community-maintained under the Databricks org with no paid Redash product.
+* [`redash`](https://github.com/getredash/redash) ⭐ 28,948 | 🐛 829 | 🌐 TypeScript | 📅 2027-01-01 - 🆓 Connect and query your data sources, build dashboards to visualize data and share them with your company. Owned by Databricks but the hosted SaaS shut down in 2021, so the project is now community-maintained under the Databricks org with no paid Redash product.
 
-* [Meltano](https://github.com/meltano/meltano) ⭐ 2,688 | 🐛 176 | 🌐 Python | 📅 2026-12-01 - 🆓 Open source convention-over-configuration product for the whole data lifecycle, all the way from loading data to analyzing it. Meltano only sells managed Cloud hosting and support SLA on top of the OSS core.
+* [Meltano](https://github.com/meltano/meltano) ⭐ 2,713 | 🐛 181 | 🌐 Python | 📅 2027-01-01 - 🆓 Open source convention-over-configuration product for the whole data lifecycle, all the way from loading data to analyzing it. Meltano only sells managed Cloud hosting and support SLA on top of the OSS core.
 
 * [Practical Business Python](https://pbpython.com) - A blog collecting and spreading ideas on how to use Python more effectively in the business setting.
 
@@ -800,4 +783,4 @@ The [header image](https://github.com/kdeldycke/awesome-billing/blob/main/assets
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2027-01-01._
